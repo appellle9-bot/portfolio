@@ -1,0 +1,97 @@
+ Mijn kleuren die ik heb gekozen
+:root {
+  --logo-color: #123845;   /* Donkerblauwgroen 
+  --title-color: #5DF6A0;  /* Groen */
+  --accent-color: #6e9e07; /* Licht grijs */
+}
+
+/*  de opmaam */
+body {
+  background-color: #ffffff;
+  color: #123845;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* voor de logo */
+header {
+  background-color: var(--logo-color);
+}
+
+.logo-box {
+  background-color: var(--logo-color);
+  color: #ffffff;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+/* Navigatie links */
+.nav-link {
+  color: #ffffff;
+}
+
+.nav-link.active,
+.nav-link:hover {
+  color: var(--title-color);
+}
+
+/* Tekstblok op de homepage */
+.hero-text {
+  background-color: var(--accent-color);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* Titels */
+.hero-text h1,
+h1, h2 {
+  color: var(--title-color);
+}
+
+/* Subtitel */
+.subtitle {
+  color: var(--title-color);
+}
+
+/* Foto */
+.hero-photo {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+/* Contactformulier */
+.contact-form {
+  background-color: var(--accent-color);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* Knoppen */
+.btn-primary {
+  background-color: var(--logo-color);
+  border-color: var(--logo-color);
+}
+
+.btn-primary:hover {
+  background-color: var(--title-color);
+  border-color: var(--title-color);
+  color: #123845;
+}
+
+/* Footer */
+footer {
+  background-color: var(--accent-color);
+  text-align: center;
+}
+
+.socials a {
+  color: var(--logo-color);
+}
+
+.socials a:hover {
+  color: var(--title-color);
+}
